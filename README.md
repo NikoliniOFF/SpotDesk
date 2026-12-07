@@ -183,13 +183,6 @@ SpotDesk сам проверяет новые версии на этой стр�
       <sub><a href="https://nikolinioff.github.io/IslandDesk/">Сайт</a> · <a href="https://github.com/NikoliniOFF/IslandDesk">GitHub</a></sub>
     </td>
   </tr>
-  <tr>
-    <td width="96" align="center"><a href="https://nikolinioff.github.io/CleanDesk/"><img src="https://nikolinioff.github.io/CleanDesk/assets/icon-256.png" alt="CleanDesk" width="72"></a></td>
-    <td>
-      <b><a href="https://nikolinioff.github.io/CleanDesk/">CleanDesk</a></b> — порядок в «Загрузках», очистка диска и обслуживание Windows: раскладывает старые файлы по папкам, находит временные файлы и кэш — с предпросмотром и отменой.<br>
-      <sub><a href="https://nikolinioff.github.io/CleanDesk/">Сайт</a> · <a href="https://github.com/NikoliniOFF/CleanDesk">GitHub</a></sub>
-    </td>
-  </tr>
   <!-- Список обновляет tools/update_cards.py из apps.json HubDesk (HubDesk первым). -->
 </table>
 
